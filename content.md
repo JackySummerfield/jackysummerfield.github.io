@@ -37,7 +37,7 @@ I'm passionate about embedding AI capabilities into vertical industry scenarios 
    Actively maintaining PlantSim-Agent, copilot-self-improving and other open-source projects, exploring new AI programming paradigms.
 
 4. **Knowledge Graph Research**
-   Deep research in manufacturing knowledge graphs during master's program, publishing 3 EI/SCI papers.
+   Deep research in manufacturing knowledge graphs during master's program, publishing 4 EI/SCI papers.
 
 ---
 
@@ -46,7 +46,7 @@ I'm passionate about embedding AI capabilities into vertical industry scenarios 
 ### Education
 
 - **Zhejiang University · M.S. Mechanical Engineering** | 2020.09 – 2023.06
-  Manufacturing Knowledge Graphs / Smart Manufacturing / Industrial Big Data. 2 EI papers + 1 SCI paper.
+  Manufacturing Knowledge Graphs / Smart Manufacturing / Industrial Big Data. 2 EI papers + 2 SCI papers.
 
 - **Zhejiang University · B.S. Industrial Engineering** | 2016.09 – 2020.06
   Simio Global Simulation Competition 1st Place · Provincial Government Scholarship · Georgia Tech Exchange
@@ -126,6 +126,10 @@ I'm passionate about embedding AI capabilities into vertical industry scenarios 
 3. **A Knowledge-enriched Framework for Life Cycle Assessment in Manufacturing** (EI)
    Procedia CIRP, 2022
    Link: https://www.sciencedirect.com/science/article/pii/S2212827122000105
+
+4. **A representation learning-based approach to enhancing manufacturing quality for low-voltage electrical products** (SCI)
+   Advanced Engineering Informatics, 2024
+   Link: https://www.sciencedirect.com/science/article/pii/S1474034624002842
 
 ### Awards
 
