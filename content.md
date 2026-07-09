@@ -14,6 +14,10 @@
   - WeChat: tjquestor
   - Phone: (+86)18868108498 
   - Location: Guangzhou / Hangzhou, China
+- Social:
+   - GitHub: https://github.com/JackySummerfield
+   - Email: mailto:taojacky@qq.com
+   - Instagram: https://www.instagram.com/jacky_summerfield
 
 ---
 
@@ -30,7 +34,7 @@ I'm passionate about embedding AI capabilities into vertical industry scenarios 
 1. **AI + Simulation**
    Compressed large simulation model delivery from 6–8 weeks to 2–3 weeks by building AI Agents to accelerate modeling workflows.
 
-2. **Logisitics Digital Platform**
+2. **Logistics Digital Platform**
    Led 40+ cross-functional team members to launch 4+ digital product modules across 3 mega distribution centers.
 
 3. **Open Source Development**
@@ -54,10 +58,10 @@ I'm passionate about embedding AI capabilities into vertical industry scenarios 
 ### Experience
 
 - **Senior Digital Platform Manager** · Procter & Gamble (China) | 2025.11 – Present
-  Leading unattended DC digital platform, driving digital product modules rollout across 3 DCs. Saved ￥1.2M in operations cost. Managing $250K annual budget.
+   Leading unattended DC digital platform, driving digital product module rollout across 3 DCs. Saved RMB 1.4M in operations cost. Managing USD 250K annual budget.
 
 - **Supply Chain Simulation Expert** · Procter & Gamble (China) | 2024.06 – Present
-  Independently developed PlantSim/AnyLogic models, validated 5 large-scale logistics automation projects nationwide with optimized solution. Leveraged AI Agent and digital twin technologies.
+   Independently developed PlantSim/AnyLogic models, validated 5 large-scale logistics automation projects nationwide with optimized solutions. Leveraged AI Agent and digital twin technologies.
 
 - **Innovation Project Manager** · Procter & Gamble (China) South China Center | 2023.08 – 2024.06
   Led warehouse automation and digital innovation projects across South China region, including AI reception, space optimization and supply network design.
@@ -79,7 +83,7 @@ I'm passionate about embedding AI capabilities into vertical industry scenarios 
 
 ### Open Source
 
-1. **PlantSim-Agent** ⭐
+1. **PlantSim-Agent**
    GitHub Copilot agent for Plant Simulation — local KB Q&A, SimTalk code generation, .psfm project analysis.
    Tags: Agent, Python, RAG, MCP
    Link: https://github.com/JackySummerfield/PlantSim-Agent
@@ -96,24 +100,24 @@ I'm passionate about embedding AI capabilities into vertical industry scenarios 
 
 4. **career-ops-copilot**
    Job search Copilot Skill — evaluate JDs, track applications, tailor resumes, prep interview stories.
-   Tags: SKill, Python, Workflow
+   Tags: Skill, Python, Workflow
    Link: https://github.com/JackySummerfield/career-ops-copilot
 
 ### Work Projects
 
 1. **Logistics Automation Simulation**
-   Led simulation analysis for mega DCs automation, reduced decision time by 50%, saved 15% project cost.
+   Led simulation analysis for mega DC automation, reduced decision time by 50%, saved 15% project cost.
    Tags: AI coding, PlantSim, Digital Twin
 
 2. **Unattended Digital Platform**
-   4 modules launched across 3 DCs — 20% labor efficiency gain, 100% paperless
+   4 modules launched across 3 DCs — 20% labor efficiency gain, 100% paperless.
    Tags: IT/OT, App, Product Design, Project Management
 
 ---
 
 ## Page 4: Publications & Awards
 
-### Publications
+### Academic Papers
 
 1. **Knowledge Graph Applications in Manufacturing: Status and Frontiers** (EI)
    Computer Integrated Manufacturing Systems, 2022
@@ -131,8 +135,9 @@ I'm passionate about embedding AI capabilities into vertical industry scenarios 
    Advanced Engineering Informatics, 2024
    Link: https://www.sciencedirect.com/science/article/pii/S1474034624002842
 
-### Awards
+### Awards & Honors
 
-- 🏆 Simio Global Student Simulation Competition **1st Place** (2019)
+- 🏆 Simio Global Student Simulation Competition — **1st Place**
+   2019 · Competed against top universities worldwide in supply chain simulation
   Link: https://mp.weixin.qq.com/s?__biz=MzA3Njg1MjIxOQ==&mid=2649784776&idx=1&sn=7f0d6c388917ae3cd1d28391344dc668&chksm=86318b81ee71517bf53057468880f2812e34c7907860c9149743db5ce7263ebab9ecb00a0290&mpshare=1&scene=1&srcid=0626PMaUZuzS2FNLxIbUivLV&sharer_shareinfo=c95146a4283625071d3f08585d403d4f&sharer_shareinfo_first=c95146a4283625071d3f08585d403d4f#rd
 
